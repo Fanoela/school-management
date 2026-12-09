@@ -36,6 +36,8 @@ target/
 
 # Local config and secrets (database password!)
 src/main/java/db.properties
+build/
+**db.properties
 .env
 
 # OS files
