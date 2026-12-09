@@ -25,7 +25,7 @@ public class LoginServlet extends HttpServlet{
 		
 		try {
 			User user = new UserDao().findByUsername(username);
-			if (user != null && BCrypt.checkpw(username, user.getPasswordHash())) {
+			if (user != null && BCrypt.checkpw(password, user.getPasswordHash())) {
 				req.getSession().setAttribute("user", user);
 				resp.sendRedirect(req.getContextPath() + "/dashboard");
 			}

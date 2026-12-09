@@ -9,6 +9,7 @@
 <body>
 
 <h1>Login</h1>
+<p style = "color:red">${error}</p>
 
 <form method='POST' action= "${pageContext.request.contextPath}/login">
 Username:
